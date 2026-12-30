@@ -13,8 +13,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence",
       "lastSolvedAt": "2026-12-28T03:07:34.832Z"
+    },
+    "Q0.233": {
+      "questionId": "Q0.233",
+      "title": "Count Elements Greater Than All Prior Elements",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements",
+      "lastSolvedAt": "2026-12-30T03:03:09.651Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-28T03:07:34.832Z"
+  "lastSynced": "2026-12-30T03:03:09.651Z"
 }
